@@ -1,0 +1,12 @@
+{
+  "title": "SCPN-QC-APPS",
+  "description": "Application-level quantum workflows including sensing and optimization with operationally defined outcomes and classical comparators.",
+  "creators": [
+    {
+      "name": "Šotek, Miroslav",
+      "orcid": "0009-0009-3560-0851"
+    }
+  ],
+  "license": "AGPL-3.0-or-later",
+  "upload_type": "software"
+}

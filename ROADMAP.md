@@ -5,12 +5,36 @@ Commercial license available
 © Code 2020–2026 Miroslav Šotek. All rights reserved.
 ORCID: 0009-0009-3560-0851
 Contact: www.anulum.li | protoscience@anulum.li
-SCPN-QC-APPS — repository construction preview
+SCPN-QC-APPS — repository foundation
 -->
-# Construction sequence
 
-Take a qualified device capability and its uncertainty into a named sensing/application report, preserving the physical observable and resource denominator.
+# Roadmap
 
-Hold the operating point fixed and compare with a classical reference. A missing model/profile must yield an unavailable result instead of an advantage claim.
+## Current foundation
 
-Install the candidate outside the source tree, verify a real consumer and exercise withdrawal before proposing an independent release.
+**Being qualified:**
+- repository identity and legal texts;
+- architecture and governance;
+- native documentation;
+- dedicated validation tools.
+
+**Domain capabilities and claims:** empty.
+
+## Capability milestones
+
+1. **Sensing workflows** with classical comparators at fixed operating points.
+2. **Optimisation workflows** with the same comparison rule.
+3. **Random-number and cryptographic workflows** with raw-source reports.
+
+**Enrolled with every implementation change:**
+- strict native typing and linting;
+- native documentation;
+- meaningful statement and branch coverage;
+- affected boundary tests and benchmarks.
+
+**Requires its own evidence and explicit approval:**
+- any claim of advantage or certification;
+- moving any source from SCPN Quantum Control;
+- public activation and release.
+
+No availability date is promised. No performance or productivity gain is promised either.

@@ -1,0 +1,12 @@
+{
+  "capabilities": [],
+  "claims": [],
+  "evidence_maturity": "architecture_only",
+  "lifecycle": "public_repository",
+  "qualified_owned_schema_ids": [],
+  "repository_name": "SCPN-QC-APPS",
+  "source_metadata": {
+    "path": "repository-domain.json",
+    "sha256": "e9a9629039c5a82b433e2cbc3c946d6d06c98d1d9cd14e48abe52543cea93c47"
+  }
+}

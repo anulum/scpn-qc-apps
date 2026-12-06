@@ -5,12 +5,44 @@ Commercial license available
 © Code 2020–2026 Miroslav Šotek. All rights reserved.
 ORCID: 0009-0009-3560-0851
 Contact: www.anulum.li | protoscience@anulum.li
-SCPN-QC-APPS — repository construction preview
+SCPN-QC-APPS — repository foundation
 -->
+
 # Validation
 
-Run `make check` from this extracted preview for its layout and missing-file control. The seven manually dispatched workflow candidates need current host and dependency qualification.
+This checkout's repository foundation is under qualification. Another repository's tests or coverage do not qualify it.
 
-Product qualification: Take a qualified device capability and its uncertainty into a named sensing/application report, preserving the physical observable and resource denominator.
+**Not qualified here:**
+- any record schema;
+- any application outcome or comparison;
+- any entropy-source report.
 
-Hold the operating point fixed and compare with a classical reference. A missing model/profile must yield an unavailable result instead of an advantage claim.
+## Maintained scope
+
+The Python repository controls and their dedicated tests are enrolled in:
+- Ruff linting and formatting;
+- strict mypy;
+- native NumPy-style documentation;
+- statement and branch coverage.
+
+**Coverage target:** full meaningful coverage of every maintained source file.
+
+**Test surface:** each repository control exposes a public entry point tested on both success and refusal paths.
+
+## Local and CI entry points
+
+- **Environment:** the selected interpreter and hash-locked dependencies in [Contributing](CONTRIBUTING.md).
+- **Named make targets:** inspect their declared local scopes only.
+- **Full runs:** full `make ci` and `make preflight` belong in CI or in an admitted pre-push environment.
+- **Partial preflight:** records omitted checks as not run and never clears whole-repository acceptance.
+- **Public CI:** runs on public material only.
+
+## Evidence limits
+
+- **Comparisons.** A comparison holds for its operating point and comparator only.
+- **Workflows.** A static workflow policy check is not hosted execution.
+
+**The maintained repository controls do not establish:**
+- domain correctness;
+- a release or DOI;
+- hosted acceptance.

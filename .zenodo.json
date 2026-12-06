@@ -1,12 +1,19 @@
 {
-  "title": "SCPN-QC-APPS",
-  "description": "Application-level quantum workflows including sensing and optimization with operationally defined outcomes and classical comparators.",
   "creators": [
     {
+      "affiliation": "ANULUM",
       "name": "Šotek, Miroslav",
       "orcid": "0009-0009-3560-0851"
     }
   ],
+  "description": "Architecture-only repository validation tooling and design for quantum application workflows in sensing, optimisation, cryptography and random-number generation, each with a fixed operating point and a classical comparator. No workflow or record schema is released.",
+  "keywords": [
+    "quantum applications",
+    "quantum sensing",
+    "classical comparison",
+    "random-number generation"
+  ],
   "license": "AGPL-3.0-or-later",
+  "title": "SCPN QC Apps",
   "upload_type": "software"
 }

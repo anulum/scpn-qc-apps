@@ -38,6 +38,6 @@ SCPN-QC-APPS — repository foundation
 
 - any claim of advantage or certification;
 - moving any source from SCPN Quantum Control;
-- public activation and release.
+- a package release.
 
 No availability date is promised. No performance or productivity gain is promised either.

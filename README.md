@@ -33,6 +33,7 @@ SCPN QC Apps is part of the **SCPN Quantum Computing Systems** group (SCPN-QUANT
 There is no run or compare command, no registered record format, and no application outcome or comparison.
 
 **What does not exist yet:**
+
 - an application workflow or its CI;
 - an outcome or comparator record;
 - an entropy-source report;
@@ -62,6 +63,7 @@ There is no run or compare command, no registered record format, and no applicat
 **Downstream:** application pilots and SCPN QC Bench read its outcomes by digest; nothing in the group imports it.
 
 **Explicit non-claims and operating boundaries:**
+
 - No advantage over a classical method is claimed without the comparator at the same operating point.
 - A missing model or profile yields an unavailable result, never an advantage claim.
 - Cryptographic and random-number outputs are not certified by this repository.
@@ -70,6 +72,7 @@ There is no run or compare command, no registered record format, and no applicat
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -92,6 +95,7 @@ None of the planned record schemas is registered or qualified by this foundation
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service, released package or DOI;
 - a public CI status;
 - an application outcome, a comparison or an entropy-source report.
@@ -117,6 +121,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

@@ -13,6 +13,7 @@ SCPN-QC-APPS — repository foundation
 ## Current foundation
 
 **Being qualified:**
+
 - repository identity and legal texts;
 - architecture and governance;
 - native documentation;
@@ -27,12 +28,14 @@ SCPN-QC-APPS — repository foundation
 3. **Random-number and cryptographic workflows** with raw-source reports.
 
 **Enrolled with every implementation change:**
+
 - strict native typing and linting;
 - native documentation;
 - meaningful statement and branch coverage;
 - affected boundary tests and benchmarks.
 
 **Requires its own evidence and explicit approval:**
+
 - any claim of advantage or certification;
 - moving any source from SCPN Quantum Control;
 - public activation and release.

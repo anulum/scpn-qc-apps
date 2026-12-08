@@ -17,6 +17,7 @@ Application claims are where overstatement is most likely. Keeping applications 
 ## Decision
 
 **What SCPN QC Apps owns:**
+
 - application workflow;
 - operating point;
 - classical comparator;
@@ -40,6 +41,7 @@ Application claims are where overstatement is most likely. Keeping applications 
 **What it cannot qualify:** unimplemented schemas, checks or records.
 
 **Architectural consequences:**
+
 - Every application carries its classical comparator.
 - Libraries below never depend on an application.
 - A dependency between the group's repositories is a pinned local release (a wheel and its digest), never a sibling path or an editable install, and it points one way only.

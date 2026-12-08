@@ -23,11 +23,13 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - application parameters and operating points;
 - device and calibration profiles;
 - comparator results.
 
 They grant no authority to:
+
 - claim an advantage without a comparator;
 - certify a cryptographic or random-number output;
 - change the operating point after a run.

@@ -18,6 +18,7 @@ SCPN-QC-APPS — repository foundation
 [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/anulum)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-anulum-ffdd00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/anulum)
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25049870.svg)](https://doi.org/10.5281/zenodo.25049870)
 
 SCPN QC Apps is being built as the application layer of the SCPN quantum computing repositories: quantum workflows for sensing, optimisation, cryptography and random-number generation, each with an operationally defined outcome and a classical comparator. It covers:
 
@@ -94,9 +95,11 @@ None of the planned record schemas is registered or qualified by this foundation
 
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
+Every release's source archive is deposited on Zenodo under the concept DOI [10.5281/zenodo.25049870](https://doi.org/10.5281/zenodo.25049870), which resolves to the newest version.
+
 **Not claimed:**
 
-- a hosted service, released package or DOI;
+- a hosted service or a released package;
 - a public CI status;
 - an application outcome, a comparison or an entropy-source report.
 

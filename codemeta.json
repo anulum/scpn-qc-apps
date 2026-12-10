@@ -17,6 +17,7 @@
   "datePublished": "2026-12-08",
   "description": "Architecture-only repository validation tooling and design for quantum application workflows in sensing, optimisation, cryptography and random-number generation, each with a fixed operating point and a classical comparator. No workflow or record schema is released.",
   "developmentStatus": "https://www.repostatus.org/#concept",
+  "identifier": "https://doi.org/10.5281/zenodo.25049870",
   "issueTracker": "https://github.com/anulum/scpn-qc-apps/issues",
   "keywords": [
     "quantum applications",

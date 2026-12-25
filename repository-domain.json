@@ -16,9 +16,9 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "SCPN-QC-APPS",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "4d932c0129855ea8f9fed8301854490da463bb9fbf1ebfab32d93a06aaaa16ed",
+    "development_lock_sha256": "6f453c1f67de652cd884512b6a7c0450284f4fd2eeaad6ee7a6e1985394d55bf",
     "supported_range": ">=3.13.16,<3.14"
   },
   "validation_profile": {
